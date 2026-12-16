@@ -1,0 +1,3 @@
+TCName,Userid,Password,Lastname,Company
+TC01_valid_login,admin,admin,,
+TC02_invalid_login,admin123,Pwd123,,
