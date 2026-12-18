@@ -1,2 +1,2 @@
 Login status: Successful
-Welcome message: Welcome User
+Welcome message: Welcome Tester
